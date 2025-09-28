@@ -18,7 +18,7 @@ interface UseAISuggestionReturn extends AISuggestionState {
   ) => void;
   rejectSuggestion: (editor: editorType) => void;
   clearSuggestion: (editor: editorType) => void;
-  toggleEnabled: () => void;
+  toggleEnabled: ()=>void
 }
 
 export const useAISuggestion = (): UseAISuggestionReturn => {
