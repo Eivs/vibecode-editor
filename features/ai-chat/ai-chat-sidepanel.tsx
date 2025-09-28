@@ -81,7 +81,7 @@ interface CodeSuggestion {
 }
 
 interface ChatMessage {
-  role: "user" | "system";
+  role: "user" | "system" | "assistant";
   content: string;
   id: string;
   timestamp: Date;

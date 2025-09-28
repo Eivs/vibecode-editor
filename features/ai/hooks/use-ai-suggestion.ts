@@ -1,4 +1,3 @@
-import type * as monaco from "monaco-editor";
 import { useCallback, useRef, useState } from "react";
 
 interface AISuggestionState {
@@ -9,16 +8,17 @@ interface AISuggestionState {
   isEnabled: boolean;
 }
 
-type editorType = monaco.editor.IStandaloneCodeEditor | null;
+type editorType = any | null;
 
 interface UseAISuggestionReturn extends AISuggestionState {
   fetchSuggestion: (type: string, editor: editorType) => Promise<void>;
   acceptSuggestion: (
     editor: editorType,
-    monaco: typeof import("monaco-editor")
+    monaco: any
   ) => void;
   rejectSuggestion: (editor: editorType) => void;
   clearSuggestion: (editor: editorType) => void;
+  toggleEnabled: () => void;
 }
 
 export const useAISuggestion = (): UseAISuggestionReturn => {
