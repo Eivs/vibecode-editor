@@ -12,13 +12,10 @@ type editorType = any | null;
 
 interface UseAISuggestionReturn extends AISuggestionState {
   fetchSuggestion: (type: string, editor: editorType) => Promise<void>;
-  acceptSuggestion: (
-    editor: editorType,
-    monaco: any
-  ) => void;
+  acceptSuggestion: (editor: editorType, monaco: any) => void;
   rejectSuggestion: (editor: editorType) => void;
   clearSuggestion: (editor: editorType) => void;
-  toggleEnabled: ()=>void
+  toggleEnabled: () => void;
 }
 
 export const useAISuggestion = (): UseAISuggestionReturn => {

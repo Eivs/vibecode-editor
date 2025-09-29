@@ -57,7 +57,11 @@ import type { Project } from "../types";
 interface ProjectTableProps {
   projects: Project[];
   onDeleteProject?: (projectId: string) => Promise<void>;
-  onUpdateProject?: (projectId: string, title: string, description: string) => Promise<void>;
+  onUpdateProject?: (
+    projectId: string,
+    title: string,
+    description: string
+  ) => Promise<void>;
   onDuplicateProject?: (projectId: string) => Promise<any>;
 }
 
